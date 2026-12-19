@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Moderation & Insights</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="images/GridWatchLogo.svg">
+</head>
+<body>
+  <header>
+    <nav class="navbar-class">
+      <ul>
+        <li>
+                <a href="index.html" class="Homepage-link">
+                <img src="https://placehold.co/36x36/orange/white?text=GW" alt="GridWatch GH Logo">
+                <span>GridWatch GH</span>
+                </a>
+        </li>
+        <li><a href="index.html">Live Feed</a></li>
+        <li><a href="tips.html">Safety & Energy Tips</a></li>
+        <li><a href="report.html">Report Outage</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Admin Moderation & Platform Insights</h1>
+    <!-- <p><em>Restricted Access: Admin Role Only</em></p> -->
+
+    <!-- Platform Metrics-->
+    <section id="admin-metrics">
+      <h2>Platform Metrics</h2>
+      <ul>
+        <li>Total Outage Reports Logged: <strong id="metric-total-reports">0</strong></li>
+        <li>Active Outage Areas Right Now: <strong id="metric-active-areas">0</strong></li>
+        <li>Registered Community Users: <strong id="metric-total-users">0</strong></li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- Report Moderation Table-->
+    <section id="report-moderation">
+      <h2>Moderate Outage Reports</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Area</th>
+            <th>Status</th>
+            <th>Notes</th>
+            <th>Reported By</th>
+            <th>Verified</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <!-- <td>#1</td>
+            <td>East Legon</td>
+            <td>Outage</td>
+            <td>ECG transformer tripped</td>
+            <td>Kwame A.</td>
+            <td>Yes</td>
+            <td>
+              <button type="button">Verify</button>
+              <button type="button">Delete Spam</button>
+            </td>
+          </tr>
+          <tr>
+            <td>#4</td>
+            <td>Test Area 123</td>
+            <td>Outage</td>
+            <td>asdfghjkl spam text</td>
+            <td>anon99</td>
+            <td>No</td>
+            <td>
+              <button type="button">Verify</button>
+              <button type="button">Delete Spam</button>
+            </td> -->
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Publish and Edit Official Safety Advisories-->
+    <section id="manage-advisories">
+      <h2>Publish Official Safety Advisory</h2>
+      <form id="publish-tip-form">
+        <div>
+          <label for="tip-title">Advisory Title:</label><br>
+          <input type="text" id="tip-title" name="title" required placeholder="e.g., Preparing Backup Power Before Planned ECG Maintenance">
+        </div>
+        <br>
+        <div>
+          <label for="tip-cat">Category:</label><br>
+          <select id="tip-cat" name="category" required>
+            <option value="Surge Protection">Surge Protection</option>
+            <option value="Load Management">Appliance Load Management</option>
+            <option value="Battery Care">Inverter & Battery Care</option>
+            <option value="Generator Safety">Generator Safety</option>
+          </select>
+        </div>
+        <br>
+        <div>
+          <label for="tip-content">Advisory Details:</label><br>
+          <textarea id="tip-content" name="content" rows="4" cols="50" required placeholder="Write clear, actionable safety or energy-saving steps..."></textarea>
+        </div>
+        <br>
+        <button type="submit">Publish Advisory</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 GridWatch GH - Admin Panel</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

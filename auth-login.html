@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gridwatch Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="images/GridWatchLogo.svg">
+</head>
+<body>
+  <header>
+    <nav class="navbar-class">
+      
+      <ul>
+        <li>
+                <a href="index.html" class="Homepage-link">
+                <img src="https://placehold.co/36x36/orange/white?text=GW" alt="GridWatch GH Logo">
+                <span>GridWatch GH</span>
+                </a>
+        </li>
+        <li><a href="index.html">Live Feed</a></li>
+        <li><a href="tips.html">Safety & Energy Tips</a></li>
+        <li><a href="report.html">Report Outage</a></li>
+        <li><a href="auth-login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Account Access</h1>
+    <p>Sign in to report power outages, upvote local updates, and manage your neighborhood preferences.</p>
+
+    <!-- Login Form-->
+    <section id="login-section">
+      <h2>Login</h2>
+      <form id="login-form">
+        <div>
+          <label for="login-email">Email Address:</label><br>
+          <input type="email" id="login-email" name="email" required placeholder="you@example.com">
+        </div>
+        <br>
+        <div>
+          <label for="login-password">Password:</label><br>
+          <input type="password" id="login-password" name="password" required>
+        </div>
+        <br>
+        <button type="submit">Log In</button>
+      </form>
+
+      <!--  for Registering if they dont have an account already-->
+      <p>Don't have an account? <a href="auth-register.html">Register here</a></p>
+
+    </section>
+
+    <hr>
+
+    
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 GridWatch GH</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+
+
+</html>

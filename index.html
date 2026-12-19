@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GridWatch GH | Power Outage Feed</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="images/GridWatchLogo.svg">
+  
+</head>
+<body>
+
+  <header>
+    <nav class="navbar-class">
+          <ul>
+            <li>
+                <a href="index.html" class="Homepage-link">
+                <img src="https://placehold.co/36x36/orange/white?text=GW" alt="GridWatch GH Logo">
+                <span>GridWatch GH</span>
+                </a>
+            </li>
+            <li><a href="index.html">Live Feed</a></li>
+            <li><a href="tips.html">Safety & Energy Tips</a></li>
+            <li><a href="report.html">Report Outage</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <!-- <li><a href="admin.html">Admin</a></li> -->
+            <li><a href="auth-login.html">Login</a></li>
+          </ul> 
+        </nav>
+    </header>
+
+  <main>
+    
+    <section id="intro-section">
+      <h1>GridWatch GH - Community Power Outage Log</h1>
+      <p>Track real-time power status across neighborhoods in Ghana, confirm local reports, and plan your work or study around outages.</p>
+      <a href="report.html">+ Report Power Status</a>
+    </section>
+    <hr>
+
+
+    <section id="neighborhood-summary">
+      <h2>Your Area Summary</h2>
+      <p>Selected Area: <strong id="user-area-name">East Legon</strong> (<a href="profile.html">Change Area</a>)</p>
+      <ul>
+        <li>Current Status Trend: <strong id="area-status-trend">Outage Reported (3 recent reports)</strong></li>
+        <li>Last Updated: <time id="area-last-updated">15 mins ago</time></li>
+      </ul>
+    </section>
+
+    <hr>
+
+
+    <section id="feed-filters">
+      <h2>Filter Live Power Reports</h2>
+      <form id="filter-form">
+        <label for="search-area">Search Area / Neighborhood:</label>
+        <input type="text" id="search-area" list="accra-areas" placeholder="e.g., East Legon, Madina, Kumasi">
+          <!-- areas in accra -->
+          <datalist id="accra-areas">
+              <option value="Abelenkpe">
+              <option value="Achimota">
+              <option value="Adabraka">
+              <option value="Adenta">
+              <option value="Adjiringanor">
+              <option value="Airport Residential">
+              <option value="Ashaiman">
+              <option value="Ashaley Botwe">
+              <option value="Asylum Down">
+              <option value="Atomic">
+              <option value="Baatsona">
+              <option value="Cantonments">
+              <option value="Dansoman">
+              <option value="Darkuman">
+              <option value="Dome">
+              <option value="Dzorwulu">
+              <option value="East Legon">
+              <option value="Gbawe">
+              <option value="Haatso">
+              <option value="Kaneshie">
+              <option value="Kasoa">
+              <option value="Korle Bu">
+              <option value="Kwabenya">
+              <option value="Kwashieman">
+              <option value="Labadi">
+              <option value="Labone">
+              <option value="Lapaz">
+              <option value="Lashibi">
+              <option value="Legon">
+              <option value="Madina">
+              <option value="Mallam">
+              <option value="Mamprobi">
+              <option value="McCarthy Hill">
+              <option value="North Legon">
+              <option value="Nungua">
+              <option value="Odorkor">
+              <option value="Ogbojo">
+              <option value="Osu">
+              <option value="Ridge">
+              <option value="Roman Ridge">
+              <option value="Sakumono">
+              <option value="Shiashie">
+              <option value="Spintex">
+              <option value="Taifa">
+              <option value="Tema">
+              <option value="Teshie">
+              <option value="Weija">
+              <option value="West Legon">
+            </datalist>
+
+
+        <label for="filter-status">Power Status:</label>
+        <select id="filter-status" name="filter-status">
+          <option value="all">All Statuses</option>
+          <option value="Power On">Power On</option>
+          <option value="Outage">Outage</option>
+          <option value="Low Voltage">Low Voltage / Fluctuating</option>
+        </select>
+
+        <label for="filter-recency">Recency:</label>
+        <select id="filter-recency" name="filter-recency">
+          <option value="all">Any Time</option>
+          <option value="1h">Last 1 Hour</option>
+          <option value="6h">Last 6 Hours</option>
+          <option value="24h">Last 24 Hours</option>
+        </select>
+
+        <button type="submit">Apply Filters</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+
+    <hr>
+
+    
+    <section id="outage-feed">
+      <h2>Live Community Power Feed</h2>
+
+<!--   Was for testing front-end before backend was set up
+           Sample report cards
+      <article class="report-card" data-id="1">
+        <header>
+          <h3>East Legon (American House Area)</h3>
+          <p>Status: <strong>Outage</strong> | <small>Verified Report</small></p>
+        </header>
+        <p>Lights went off suddenly around 6:45 PM. Entire street is dark; ECG transformer tripped.</p>
+        <ul>
+          <li>Estimated Duration: 3 - 4 hours</li>
+          <li>Reported By: Kwame A.</li>
+          <li>Timestamp: <time datetime="2026-12-07T18:45">Dec 7, 2026 - 6:45 PM</time></li>
+        </ul>
+        <div>
+          <button type="button" class="upvote-button">Confirm Report (<span class="upvote-count">14</span>)</button>
+        </div>
+      </article>
+
+      <hr>
+
+       Sample Report Card 2 
+      <article class="report-card" data-id="2">
+        <header>
+          <h3>Madina (Zongo Junction)</h3>
+          <p>Status: <strong>Low Voltage / Fluctuating</strong></p>
+        </header>
+        <p>Heavy voltage fluctuations for the past 30 minutes. Unplugging fridge and TV to avoid damage.</p>
+        <ul>
+          <li>Estimated Duration: Unknown</li>
+          <li>Reported By: Ama M.</li>
+          <li>Timestamp: <time datetime="2026-12-07T19:10">Dec 7, 2026 - 7:10 PM</time></li>
+        </ul>
+        <div>
+          <button type="button" class="upvote-button">Confirm Report (<span class="upvote-count">6</span>)</button>
+        </div>
+      </article>   -->
+      
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 GridWatch GH - CS3139 Web Technologies Project</p>
+  </footer>
+  
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/feed.js"></script>
+</body>
+</html>

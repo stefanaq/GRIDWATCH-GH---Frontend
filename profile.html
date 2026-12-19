@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GridWatch GH | User Profile & Preferences</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="images/GridWatchLogo.svg">
+</head>
+<body>
+  <header>
+    <nav class="navbar-class">
+      
+      <ul>
+        <li>
+                <a href="index.html" class="brand-link">
+                <img src="https://placehold.co/36x36/orange/white?text=GW" alt="GridWatch GH Logo">
+                <span>GridWatch GH</span>
+                </a>
+        </li>
+        <li><a href="index.html">Live Feed</a></li>
+        <li><a href="tips.html">Safety and Energy Tips</a></li>
+        <li><a href="report.html">Report Outage</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <!-- <li><a href="admin.html">Admin</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Profile</h1>
+
+    <!-- Edit Profile and setting location-->
+    <section id="profile-settings">
+      <h2>Location & Backup Preferences</h2>
+      <form id="edit-profile-form">
+        <div>
+          <label for="profile-name">Full Name:</label><br>
+          <input type="text" id="profile-name" name="name" value="Kwame Asante" required>
+        </div>
+        <br>
+        <div>
+          <label for="profile-email">Email Address:</label><br>
+          <input type="email" id="profile-email" name="email" value="kwame@example.com" readonly>
+        </div>
+        <br>
+        <div>
+          <!-- Enforcing city as accra -->
+          <label for="profile-city">City:</label><br>
+          <input type="text" id="profile-city" name="city" value="Accra" required readonly>
+        </div>
+        <br>
+        <div>
+          <label for="profile-neighborhood">Neighborhood:</label><br>
+          <input type="text" id="profile-neighborhood" list="accra-areas" name="neighborhood" value="East Legon" required>
+            <!-- List of areas in accra -->
+            <datalist id="accra-areas">
+              <option value="Abelenkpe">
+              <option value="Achimota">
+              <option value="Adabraka">
+              <option value="Adenta">
+              <option value="Adjiringanor">
+              <option value="Airport Residential">
+              <option value="Ashaiman">
+              <option value="Ashaley Botwe">
+              <option value="Asylum Down">
+              <option value="Atomic">
+              <option value="Baatsona">
+              <option value="Cantonments">
+              <option value="Dansoman">
+              <option value="Darkuman">
+              <option value="Dome">
+              <option value="Dzorwulu">
+              <option value="East Legon">
+              <option value="Gbawe">
+              <option value="Haatso">
+              <option value="Kaneshie">
+              <option value="Kasoa">
+              <option value="Korle Bu">
+              <option value="Kwabenya">
+              <option value="Kwashieman">
+              <option value="Labadi">
+              <option value="Labone">
+              <option value="Lapaz">
+              <option value="Lashibi">
+              <option value="Legon">
+              <option value="Madina">
+              <option value="Mallam">
+              <option value="Mamprobi">
+              <option value="McCarthy Hill">
+              <option value="North Legon">
+              <option value="Nungua">
+              <option value="Odorkor">
+              <option value="Ogbojo">
+              <option value="Osu">
+              <option value="Ridge">
+              <option value="Roman Ridge">
+              <option value="Sakumono">
+              <option value="Shiashie">
+              <option value="Spintex">
+              <option value="Taifa">
+              <option value="Tema">
+              <option value="Teshie">
+              <option value="Weija">
+              <option value="West Legon">
+            </datalist>
+
+        </div>
+        <br>
+        <div>
+          <label for="profile-backup">Preferred Backup Setup:</label><br>
+          <select id="profile-backup" name="backup_setup">
+            <option value="Inverter" selected>Inverter</option>
+            <option value="Solar">Solar System</option>
+            <option value="Generator">Fuel Generator</option>
+            <option value="Power Bank">Power Bank / Rechargeable Lamps</option>
+            <option value="None">None</option>
+          </select>
+        </div>
+        <br>
+        <button type="submit">Save Profile Changes</button>
+      </form>
+    </section>
+
+    <hr>
+
+    <!-- Bookmarked Guides-->
+    <section id="bookmarked-tips">
+      <h2>My Bookmarked Safety & Energy Guides</h2>
+      <ul id="user-bookmarks-list">
+        <li>
+          <strong>Protecting Fridges & TVs from Low Voltage</strong> (Surge Protection) -
+          <a href="tips.html">View Guide</a> |
+          <button type="button">Remove</button>
+        </li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- History -->
+    <section id="my-reports">
+      <h2>My Submitted Power Reports</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Area</th>
+            <th>Status</th>
+            <th>Notes</th>
+            <th>Upvotes</th>
+            <th>Date</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>East Legon</td>
+            <td>Outage</td>
+            <td>ECG transformer tripped near American House</td>
+            <td>14</td>
+            <td>Dec 7, 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 GridWatch GH</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

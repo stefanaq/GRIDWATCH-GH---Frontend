@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safety & Energy-Saving Tips</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="images/GridWatchLogo.svg">
+</head>
+<body>
+  <header>
+    <nav class="navbar-class">
+      
+      <ul>
+        <li>
+                <a href="index.html" class="Homepage-link">
+                <img src="https://placehold.co/36x36/orange/white?text=GW" alt="GridWatch GH Logo">
+                <span>GridWatch GH</span>
+                </a>
+        </li>
+        <li><a href="index.html">Live Feed</a></li>
+        <li><a href="tips.html">Safety & Energy Tips</a></li>
+        <li><a href="report.html">Report Outage</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <!-- <li><a href="admin.html">Admin</a></li> -->
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Safety Advisories & Energy-Saving Guides</h1>
+    <p>Practical advice for protecting appliances during voltage fluctuations and extending backup battery life.</p>
+
+  
+    <section id="tips-controls">
+      <form id="tips-filter-form">
+        <label for="tip-category">Filter by Category:</label>
+        <select id="tip-category" name="category">
+          <option value="all">All Categories</option>
+          <option value="Surge Protection">Surge Protection</option>
+          <option value="Load Management">Appliance Load Management</option>
+          <option value="Battery Care">Inverter & Battery Care</option>
+          <option value="Generator Safety">Generator Safety</option>
+        </select>
+
+        <label>
+          <input type="checkbox" id="only-bookmarked"> Show Bookmarked Guides Only
+        </label>
+      </form>
+    </section>
+
+    <hr>
+
+    
+    <section id="tips-list">
+      <article class="tip-card" data-tip-id="101">
+        <header>
+          <h2>Protecting Fridges & TVs from Low Voltage</h2>
+          <p>Category: <strong>Surge Protection</strong> | <small>Official Advisory</small></p>
+        </header>
+        <p>Use automatic voltage switchers (AVS / Fridge Guards) with a 3-to-5 minute delay timer so power surges right after restoration do not burn out your compressor.</p>
+        <button type="button" class="bookmark-button">Bookmark Guide</button>
+      </article>
+
+      <hr>
+
+      <article class="tip-card" data-tip-id="102">
+        <header>
+          <h2>Maximizing Inverter & Solar Battery Lifespan</h2>
+          <p>Category: <strong>Battery Care</strong> | <small>Official Advisory</small></p>
+        </header>
+        <p>Avoid draining deep-cycle lead-acid or tubular batteries below 50% capacity regularly, and disconnect heavy heating appliances like irons and kettles from inverter circuits.</p>
+        <button type="button" class="bookmark-button">Bookmark Guide</button>
+      </article>
+
+      <hr>
+
+      <article class="tip-card" data-tip-id="103">
+        <header>
+          <h2>Safe Generator Placement & Carbon Monoxide Prevention</h2>
+          <p>Category: <strong>Generator Safety</strong> | <small>Official Advisory</small></p>
+        </header>
+        <p>Never operate portable fuel generators indoors, in enclosed corridors, or near open bedroom windows. Keep generators at least 6 meters away from living spaces.</p>
+        <button type="button" class="bookmark-button">Bookmark Guide</button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 GridWatch GH</p>
+  </footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/tips.js"></script>
+</body>
+</html>

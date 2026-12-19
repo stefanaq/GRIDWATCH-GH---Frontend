@@ -1,0 +1,282 @@
+*{
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2,
+h3{
+    color: #f59e0b;
+}
+
+header {
+    background-color: #0b132b;
+}
+
+body{
+    background-color: #1c2541;
+    margin:0;
+    color: #f8fafc;
+    line-height: 1.5;
+}
+
+main {
+    max-width: 900px;       /* Prevents content on page from stretching too wide to help when opening on phones */
+    margin: 30px auto;      /* Centers the main content horizontally */
+    padding: 0 20px;        /* space between the screen edges on phone screens */
+}
+
+hr {
+    display: none;
+}
+
+.navbar-class ul {
+    list-style-type: none;
+    background-color: #0b132b;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+}
+
+.navbar-class li {
+    display: flex; /* Forces the <a> inside to stretch to the full bar height */
+}
+
+.navbar-class a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: flex;
+    align-items: center; /* Vertically centers text and logo inside the full-height box */
+    gap: 8px;
+}
+
+.nav-logo {
+  height: 32px;
+  width: auto;
+  display: block;
+}
+
+.navbar-class a:hover {
+    background-color: black;
+}
+
+.navbar-class li:last-child {
+    margin-left: auto;
+}
+
+
+#intro-section,
+#neighborhood-summary,
+#feed-filters,
+.report-card,
+.tip-card,
+#login-section,
+#register-section,
+#report-form-section,
+#profile-settings,
+#bookmarked-tips,
+#my-reports,
+#admin-metrics,
+#report-moderation,
+#manage-advisories {
+  background-color: #283655;
+  border: 1px solid #3a506b;
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="datetime-local"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button,
+#intro-section a {
+  display: inline-block;
+  background-color: #d97706;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+#intro-section a:hover {
+  background-color: #b45309;
+}
+
+.report-card.status-outage {
+  border-left: 6px solid #dc2626; /* Red for Outage */
+}
+
+.report-card.status-fluctuating {
+  border-left: 6px solid #f59e0b; /* Amber for Low Voltage */
+}
+
+.report-card.status-on {
+  border-left: 6px solid #16a34a; /* Green for Power On */
+}
+
+
+/* TESTING TESTING */
+/* 1. Readable links on dark backgrounds */
+main a:not(#intro-section a) {
+  color: #fbbf24;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+main a:not(#intro-section a):hover {
+  text-decoration: underline;
+}
+
+/* 2. Horizontal filter bar on index.html */
+#filter-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+#filter-form label {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}
+
+/* 3. Secondary & Danger button styles */
+button[type="reset"],
+.verify-button {
+  background-color: #3a506b;
+}
+
+button[type="reset"]:hover,
+.verify-button:hover {
+  background-color: #4b6587;
+}
+
+.delete-button,
+.remove-bookmark-button {
+  background-color: #dc2626;
+}
+
+.delete-button:hover,
+.remove-bookmark-button:hover {
+  background-color: #b91c1c;
+}
+
+/* 4. Modern dark-mode tables (profile.html & admin.html) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  border: none;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #3a506b;
+}
+
+th {
+  background-color: #1c2541;
+  color: #f59e0b;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+tr:hover td {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* 5. Admin KPI Stat Cards (admin.html) */
+#admin-metrics ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+#admin-metrics li {
+  background-color: #1c2541;
+  border: 1px solid #3a506b;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+#admin-metrics li strong {
+  display: block;
+  font-size: 1.75rem;
+  color: #f59e0b;
+  margin-top: 6px;
+}
+
+/* 6. Fieldset, readonly inputs & subtle card metadata */
+fieldset {
+  border: 1px solid #3a506b;
+  border-radius: 8px;
+  padding: 14px 18px;
+}
+
+legend {
+  color: #f59e0b;
+  font-weight: 600;
+  padding: 0 6px;
+}
+
+input[readonly] {
+  background-color: #cbd5e1;
+  color: #475569;
+  cursor: not-allowed;
+}
+
+.report-card ul {
+  list-style: none;
+  padding: 10px 14px;
+  background-color: #1c2541;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+/* 7. Clean centered footer */
+footer {
+  max-width: 900px;
+  margin: 40px auto 24px;
+  padding: 16px 20px 0;
+  border-top: 1px solid #3a506b;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
