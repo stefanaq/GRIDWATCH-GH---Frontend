@@ -1,5 +1,4 @@
 
-// dont forget to change this to  the Render backend URL after deploy
 const API_BASE_URL = "https://gridwatch-gh-backend-u95h.onrender.com/api";
 
 const GridWatchAPI = {
