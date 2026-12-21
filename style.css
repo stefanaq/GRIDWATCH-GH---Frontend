@@ -13,16 +13,9 @@ header {
     background-color: #0b132b;
 }
 
-body{
-    background-color: #1c2541;
-    margin:0;
-    color: #f8fafc;
-    line-height: 1.5;
-}
-
 main {
     max-width: 900px;       /* Prevents content on page from stretching too wide to help when opening on phones */
-    margin: 30px auto;      /* Centers the main content horizontally */
+    margin: 30px auto;      /* Center the main content horizontally */
     padding: 0 20px;        /* space between the screen edges on phone screens */
 }
 
@@ -37,6 +30,7 @@ hr {
     padding: 0;
     display: flex;
     align-items: stretch;
+    flex-wrap: wrap; /* stop links from overflowing when viewed on small screen */
 }
 
 .navbar-class li {
@@ -66,7 +60,7 @@ hr {
     margin-left: auto;
 }
 
-
+/*report card styling */
 #intro-section,
 #neighborhood-summary,
 #feed-filters,
@@ -80,8 +74,11 @@ hr {
 #my-reports,
 #admin-metrics,
 #report-moderation,
-#manage-advisories {
-  background-color: #283655;
+#manage-advisories,
+#tip-controls {
+  /* background-color: #283655; */
+  background-color: rgba(40, 54, 85, 0.88);
+  backdrop-filter: blur(6px);
   border: 1px solid #3a506b;
   border-radius: 10px;
   padding: 20px 24px;
@@ -143,8 +140,8 @@ button:hover,
 }
 
 
-/* TESTING TESTING */
-/* 1. Readable links on dark backgrounds */
+
+/*Readable links on the dark background */
 main a:not(#intro-section a) {
   color: #fbbf24;
   text-decoration: none;
@@ -155,7 +152,7 @@ main a:not(#intro-section a):hover {
   text-decoration: underline;
 }
 
-/* 2. Horizontal filter bar on index.html */
+/*Horizontal filter bar on index.html */
 #filter-form {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -168,7 +165,7 @@ main a:not(#intro-section a):hover {
   color: #cbd5e1;
 }
 
-/* 3. Secondary & Danger button styles */
+/*Secondary and danger button styles */
 button[type="reset"],
 .verify-button {
   background-color: #3a506b;
@@ -189,7 +186,7 @@ button[type="reset"]:hover,
   background-color: #b91c1c;
 }
 
-/* 4. Modern dark-mode tables (profile.html & admin.html) */
+/*dark-mode tables */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -216,7 +213,7 @@ tr:hover td {
   background-color: rgba(255, 255, 255, 0.03);
 }
 
-/* 5. Admin KPI Stat Cards (admin.html) */
+/*Admin Stat Card styling */
 #admin-metrics ul {
   list-style: none;
   padding: 0;
@@ -242,7 +239,7 @@ tr:hover td {
   margin-top: 6px;
 }
 
-/* 6. Fieldset, readonly inputs & subtle card metadata */
+/*Fieldset, readonly inputs and subtle card metadata */
 fieldset {
   border: 1px solid #3a506b;
   border-radius: 8px;
@@ -270,7 +267,7 @@ input[readonly] {
   color: #cbd5e1;
 }
 
-/* 7. Clean centered footer */
+/*centered footer */
 footer {
   max-width: 900px;
   margin: 40px auto 24px;
@@ -279,4 +276,30 @@ footer {
   text-align: center;
   font-size: 0.85rem;
   color: #94a3b8;
+}
+
+/* background banner */
+body {
+  background:
+    linear-gradient(180deg, rgba(11, 19, 43, 0.72) 0%, rgba(28, 37, 65, 0.85) 100%),
+    url("images/banner.jpg") center / cover no-repeat fixed;
+  margin: 0;
+  color: #f8fafc;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+#intro-section h1 {
+  font-size: 1.85rem;
+  margin-top: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  color: #fbbf24;
+}
+
+#intro-section p {
+  color: #e2e8f0;
+  font-size: 1.05rem;
+  max-width: 680px;
+  margin-bottom: 20px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
 }
